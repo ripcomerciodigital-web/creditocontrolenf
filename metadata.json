@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Client Credit Control",
+  "description": "A web application to manage multi-user credit usage, based on a spreadsheet. It allows viewing, adding, editing, and deleting client credit information.",
+  "requestFramePermissions": []
+}
